@@ -148,7 +148,7 @@
           data-testid="lang-progress"
           x="160.11"
           y="0"
-          width="45.7"
+          width="45.71"
           height="8"
           fill="#198CE7"
         />
@@ -156,9 +156,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="205.81"
+          x="205.82000000000002"
           y="0"
-          width="28.24"
+          width="28.23"
           height="8"
           fill="#3572A5"
         />
@@ -219,7 +219,7 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#DA5B0B" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Jupyter Notebook 64.04%
+        Jupyter Notebook 64.05%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
